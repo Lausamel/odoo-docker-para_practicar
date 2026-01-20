@@ -1,0 +1,14 @@
+# Datos de Odoo
+*.pyc
+__pycache__/
+
+# Base de datos y volúmenes
+odoo-db-data/
+*.log
+
+# Configuración local
+.env
+
+# SO
+.DS_Store
+Thumbs.db
